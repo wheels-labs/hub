@@ -1,0 +1,15 @@
+apiVersion: wheels/v1alpha1
+kind: HubIndex
+labs:
+    sandbox:
+        title: A plain Linux VM
+        providers:
+            - kvm
+        versions:
+            v1.0.0:
+                url: https://codeload.github.com/wheels-labs/lab-sandbox/tar.gz/refs/tags/v1.0.0
+vms:
+    ubuntu-26.04:
+        versions:
+            v1.0.0:
+                url: https://codeload.github.com/wheels-labs/vm-ubuntu-26.04/tar.gz/refs/tags/v1.0.0
