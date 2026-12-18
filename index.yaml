@@ -16,12 +16,15 @@ spots:
             v0.0.1:
                 url: https://codeload.github.com/wheels-labs/spot-multi-vm/tar.gz/refs/tags/v0.0.1
     sandbox:
-        title: A plain Linux VM
+        title: A plain Linux machine, as a VM or a container
         providers:
             - kvm
+            - podman
         versions:
             v0.0.1:
                 url: https://codeload.github.com/wheels-labs/spot-sandbox/tar.gz/refs/tags/v0.0.1
+            v0.0.2:
+                url: https://codeload.github.com/wheels-labs/spot-sandbox/tar.gz/refs/tags/v0.0.2
 vms:
     builder:
         versions:
