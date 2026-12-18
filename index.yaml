@@ -9,7 +9,17 @@ spots:
             v0.0.1:
                 url: https://codeload.github.com/wheels-labs/spot-sandbox/tar.gz/refs/tags/v0.0.1
 vms:
+    builder:
+        versions:
+            v0.0.1:
+                url: https://codeload.github.com/wheels-labs/vm-builder/tar.gz/refs/tags/v0.0.1
+    docker:
+        versions:
+            v0.0.1:
+                url: https://codeload.github.com/wheels-labs/vm-docker/tar.gz/refs/tags/v0.0.1
     ubuntu-26.04:
         versions:
             v0.0.1:
                 url: https://codeload.github.com/wheels-labs/vm-ubuntu-26.04/tar.gz/refs/tags/v0.0.1
+            v0.1.0:
+                url: https://codeload.github.com/wheels-labs/vm-ubuntu-26.04/tar.gz/refs/tags/v0.1.0
