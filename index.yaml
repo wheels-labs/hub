@@ -1,6 +1,20 @@
 apiVersion: wheels/draft
 kind: HubIndex
 spots:
+    multi-vm:
+        title: Three Linux VMs on one network
+        description: |-
+            A main VM and two smaller nodes, all with Ubuntu 26.04. They reach each other and the
+            internet, and nothing else. Use it to try things between machines, or as a starting
+            point for a spot of your own.
+        tags:
+            - linux
+            - reference
+        providers:
+            - kvm
+        versions:
+            v0.0.1:
+                url: https://codeload.github.com/wheels-labs/spot-multi-vm/tar.gz/refs/tags/v0.0.1
     sandbox:
         title: A plain Linux VM
         providers:
