@@ -1,6 +1,19 @@
 apiVersion: wheels/draft
 kind: HubIndex
 spots:
+    ansible:
+        title: Ansible, with two machines to work on
+        description: |-
+            A control machine with Ansible and two example playbooks, and two plain nodes that it
+            can log in to. Write a playbook, run it, and throw the machines away when they're a mess.
+        tags:
+            - ansible
+            - linux
+        providers:
+            - kvm
+        versions:
+            v0.0.1:
+                url: https://codeload.github.com/wheels-labs/spot-ansible/tar.gz/refs/tags/v0.0.1
     multi-vm:
         title: Three Linux VMs on one network
         description: |-
