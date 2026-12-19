@@ -67,3 +67,9 @@ vms:
                 url: https://codeload.github.com/wheels-labs/vm-ubuntu-26.04/tar.gz/refs/tags/v0.1.0
             v0.1.1:
                 url: https://codeload.github.com/wheels-labs/vm-ubuntu-26.04/tar.gz/refs/tags/v0.1.1
+containers:
+    example:
+        oci: ghcr.io/wheels-labs/ctr-example
+        versions:
+            v0.0.1:
+                url: https://codeload.github.com/wheels-labs/ctr-example/tar.gz/refs/tags/v0.0.1
