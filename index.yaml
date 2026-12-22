@@ -1,7 +1,7 @@
 apiVersion: wheels/draft
 kind: HubIndex
 spots:
-    ansible:
+    wheels-labs/ansible:
         title: Ansible, with two machines to work on
         description: |-
             A control machine with Ansible and two example playbooks, and two plain nodes that it
@@ -12,9 +12,9 @@ spots:
         providers:
             - kvm
         versions:
-            v0.0.1:
-                url: https://codeload.github.com/wheels-labs/spot-ansible/tar.gz/refs/tags/v0.0.1
-    multi-vm:
+            v0.0.1: {}
+            v0.0.2: {}
+    wheels-labs/multi-vm:
         title: Three Linux VMs on one network
         description: |-
             A main VM and two smaller nodes, all with Ubuntu 26.04. They reach each other and the
@@ -26,50 +26,40 @@ spots:
         providers:
             - kvm
         versions:
-            v0.0.1:
-                url: https://codeload.github.com/wheels-labs/spot-multi-vm/tar.gz/refs/tags/v0.0.1
-    sandbox:
+            v0.0.1: {}
+            v0.0.2: {}
+    wheels-labs/sandbox:
         title: A plain Linux machine, as a VM or a container
         providers:
             - kvm
             - podman
         versions:
-            v0.0.1:
-                url: https://codeload.github.com/wheels-labs/spot-sandbox/tar.gz/refs/tags/v0.0.1
-            v0.0.2:
-                url: https://codeload.github.com/wheels-labs/spot-sandbox/tar.gz/refs/tags/v0.0.2
+            v0.0.1: {}
+            v0.0.2: {}
+            v0.0.3: {}
 vms:
-    ansible:
-        oci: ghcr.io/wheels-labs/vm-ansible
+    wheels-labs/ansible:
         versions:
-            v0.0.1:
-                url: https://codeload.github.com/wheels-labs/vm-ansible/tar.gz/refs/tags/v0.0.1
-    builder:
-        oci: ghcr.io/wheels-labs/vm-builder
+            v0.0.1: {}
+            v0.0.2: {}
+    wheels-labs/builder:
         versions:
-            v0.0.1:
-                url: https://codeload.github.com/wheels-labs/vm-builder/tar.gz/refs/tags/v0.0.1
-            v0.0.2:
-                url: https://codeload.github.com/wheels-labs/vm-builder/tar.gz/refs/tags/v0.0.2
-    docker:
-        oci: ghcr.io/wheels-labs/vm-docker
+            v0.0.1: {}
+            v0.0.2: {}
+            v0.0.3: {}
+    wheels-labs/docker:
         versions:
-            v0.0.1:
-                url: https://codeload.github.com/wheels-labs/vm-docker/tar.gz/refs/tags/v0.0.1
-            v0.0.2:
-                url: https://codeload.github.com/wheels-labs/vm-docker/tar.gz/refs/tags/v0.0.2
-    ubuntu-26.04:
-        oci: ghcr.io/wheels-labs/vm-ubuntu-26.04
+            v0.0.1: {}
+            v0.0.2: {}
+            v0.0.3: {}
+    wheels-labs/ubuntu-26.04:
         versions:
-            v0.0.1:
-                url: https://codeload.github.com/wheels-labs/vm-ubuntu-26.04/tar.gz/refs/tags/v0.0.1
-            v0.1.0:
-                url: https://codeload.github.com/wheels-labs/vm-ubuntu-26.04/tar.gz/refs/tags/v0.1.0
-            v0.1.1:
-                url: https://codeload.github.com/wheels-labs/vm-ubuntu-26.04/tar.gz/refs/tags/v0.1.1
+            v0.0.1: {}
+            v0.1.0: {}
+            v0.1.1: {}
+            v0.1.2: {}
 containers:
-    example:
-        oci: ghcr.io/wheels-labs/ctr-example
+    wheels-labs/example:
         versions:
-            v0.0.1:
-                url: https://codeload.github.com/wheels-labs/ctr-example/tar.gz/refs/tags/v0.0.1
+            v0.0.1: {}
+            v0.0.2: {}
