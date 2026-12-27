@@ -11,9 +11,29 @@ spots:
             - linux
         providers:
             - kvm
+        recipes:
+            - kvm
         versions:
             v0.0.1: {}
             v0.0.2: {}
+    wheels-labs/go:
+        title: Change a Go app, and let CI test it and build its image
+        description: |-
+            A small web app in a git repository of your own, with CI. Change it and push: the platform
+            tests it and builds its image, and you run that image and see your change in the browser.
+        tags:
+            - go
+            - git
+            - ci
+            - docker
+        needs:
+            - git
+        providers:
+            - kvm
+        recipes:
+            - kvm
+        versions:
+            v0.0.1: {}
     wheels-labs/multi-vm:
         title: Three Linux VMs on one network
         description: |-
@@ -25,12 +45,17 @@ spots:
             - reference
         providers:
             - kvm
+        recipes:
+            - kvm
         versions:
             v0.0.1: {}
             v0.0.2: {}
     wheels-labs/sandbox:
         title: A plain Linux machine, as a VM or a container
         providers:
+            - kvm
+            - podman
+        recipes:
             - kvm
             - podman
         versions:
