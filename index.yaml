@@ -34,6 +34,23 @@ spots:
             - kvm
         versions:
             v0.0.1: {}
+    wheels-labs/kubernetes:
+        title: A Kubernetes cluster, made by k3s, kind or kubeadm
+        description: |-
+            A small cluster of your own, with nothing installed in it: no ingress controller and no
+            add-ons. Use it from your machine with kubectl, and give your Services addresses. k3s makes
+            it by default; kind and kubeadm are the other choices.
+        tags:
+            - kubernetes
+            - k3s
+            - kind
+            - kubeadm
+        providers:
+            - kvm
+        recipes:
+            - kvm
+        versions:
+            v0.0.1: {}
     wheels-labs/multi-vm:
         title: Three Linux VMs on one network
         description: |-
