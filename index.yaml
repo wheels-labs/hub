@@ -92,18 +92,21 @@ vms:
             v0.0.1: {}
             v0.0.2: {}
             v0.0.3: {}
+            v0.0.4: {}
     wheels-labs/builder:
         versions:
             v0.0.1: {}
             v0.0.2: {}
             v0.0.3: {}
             v0.0.4: {}
+            v0.0.5: {}
     wheels-labs/docker:
         versions:
             v0.0.1: {}
             v0.0.2: {}
             v0.0.3: {}
             v0.0.4: {}
+            v0.0.5: {}
     wheels-labs/ubuntu-26.04:
         versions:
             v0.0.1: {}
