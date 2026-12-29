@@ -16,6 +16,7 @@ spots:
         versions:
             v0.0.1: {}
             v0.0.2: {}
+            v0.0.3: {}
     wheels-labs/go:
         title: Change a Go app, and let CI test it and build its image
         description: |-
@@ -34,6 +35,7 @@ spots:
             - kvm
         versions:
             v0.0.1: {}
+            v0.0.2: {}
     wheels-labs/kubernetes:
         title: A Kubernetes cluster, made by k3s, kind or kubeadm
         description: |-
@@ -51,10 +53,11 @@ spots:
             - kvm
         versions:
             v0.0.1: {}
+            v0.0.2: {}
     wheels-labs/multi-vm:
         title: Three Linux VMs on one network
         description: |-
-            A main VM and two smaller nodes, all with Ubuntu 26.04. They reach each other and the
+            Three VMs, the first one bigger, all with Ubuntu 26.04. They reach each other and the
             internet, and nothing else. Use it to try things between machines, or as a starting
             point for a spot of your own.
         tags:
@@ -67,6 +70,7 @@ spots:
         versions:
             v0.0.1: {}
             v0.0.2: {}
+            v0.0.3: {}
     wheels-labs/sandbox:
         title: A plain Linux machine, as a VM or a container
         providers:
@@ -80,6 +84,7 @@ spots:
             v0.0.2: {}
             v0.0.3: {}
             v0.0.4: {}
+            v0.0.5: {}
 vms:
     wheels-labs/ansible:
         versions:
