@@ -54,7 +54,8 @@ spots:
         versions:
             v0.0.1: {}
             v0.0.2: {}
-            v0.1.0: {}
+            v0.1.0:
+                wheels: v0.9.0
     wheels-labs/multi-vm:
         title: Three Linux VMs on one network
         description: |-
